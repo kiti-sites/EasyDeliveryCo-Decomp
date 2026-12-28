@@ -1,4 +1,4 @@
-\# Decompilação da demo do jogo "Easy Delivery Co."
+# Decompilação da demo do jogo "Easy Delivery Co."
 
 
 
