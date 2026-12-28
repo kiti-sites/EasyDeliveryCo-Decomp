@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f62c9c65cf3354c93be831c8bc075510, type: 3}
+  m_Name: ScreenSpaceAmbientOcclusion
+  m_EditorClassIdentifier:
+  m_Active: 1
+  m_Settings:
+    AOMethod: 1
+    Downsample: 1
+    AfterOpaque: 0
+    Source: 1
+    NormalSamples: 1
+    Intensity: 0.5
+    DirectLightingStrength: 1
+    Radius: 0.5
+    Samples: 0
+    BlurQuality: 0
+    Falloff: 60
+    SampleCount: -1
+  m_BlueNoise256Textures:
+  - {fileID: 2800000, guid: aacb55ee7f9264243b8e206b31597b67, type: 3}
+  - {fileID: 2800000, guid: 3ed7dbe50a61e8d47ae61d693b809d45, type: 3}
+  - {fileID: 2800000, guid: 41e4f77e2fb330c409774bd314a38de4, type: 3}
+  - {fileID: 2800000, guid: 4ec9d03e93ecf4f4faa99569d9bb1726, type: 3}
+  - {fileID: 2800000, guid: 1f1b46a38fa3ce044b378c3da53eba0d, type: 3}
+  - {fileID: 2800000, guid: 498022b6ba9a09f48b6b1f1bb65f1f7a, type: 3}
+  - {fileID: 2800000, guid: af931b7e7ff5d324c844686b2adee96b, type: 3}
+  m_Shader: {fileID: 4800000, guid: 7aedb811e7fc0d94a84b2a2f8dd3ff20, type: 3}

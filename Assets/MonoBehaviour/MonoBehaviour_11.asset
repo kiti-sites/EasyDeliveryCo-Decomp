@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1475867795, guid: 116731bf196a0765561f5b41b5704c9c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  OSMNodeID: 0
+  activeSplineNode: 1
+  leftIndent: 3.6621094
+  leftIndentAlignment: 0
+  rightIndent: 3.6621094
+  rightIndentAlignment: 0
+  leftSurrounding: 2
+  rightSurrounding: 2
+  leftSurroundingAdjusted: 0
+  rightSurroundingAdjusted: 0.6893921
+  radius: 0
+  bridgeObject: 0
+  bridgeStartLevelDistance: 0
+  bridgeEndLevelDistance: 0
+  rotation: 0
+  position: {x: -458.62912, y: 304.55878, z: -238.06197}
+  oldPosition: {x: -458.62912, y: 304.55878, z: -238.06197}
+  positionTmp: {x: 0, y: 0, z: 0}
+  controlType: 0
+  controlTypeTmp: 0
+  rotations: 0
+  circularRadius: 1
+  circularAngle: 90
+  circularSegments: 10
+  splineStrength: 0.5
+  direction: {x: 0.9268545, y: -0.22064294, z: 0.30373904}
+  direction1: {x: 0.9502744, y: 0, z: 0.31141394}
+  rl: {x: -458.5785, y: 304.5588, z: -235.58145}
+  rr: {x: -458.67975, y: 304.55875, z: -240.54248}
+  followTerrainContours: 0
+  startSplinePoint: 24
+  startDistance: 115.88228
+  startUVY: 0
+  totalDistance: 44.968674
+  totalDistanceString: 44.97 m
+  slopeAngle: 13.07695
+  angleString: 13
+  gradeString: 23.29
+  rotationCenter: 0.5
+  soData: []
+  controllerType: 0
+  randomYPosition: 0
+  randomMinYPosition: 0
+  randomMaxYPosition: 0.22456172
+  minRandomYPositionDistance: 0
+  maxRandomYPositionDistance: 0
+  randomMinRotation: 0
+  randomMaxRotation: 0
+  minRandomRotationDistance: 0
+  maxRandomRotationDistance: 0
+  prevLeftIndent: 0
+  prevRightIndent: 0
+  prevLeftSurrounding: 0
+  prevRightSurrounding: 0
+  prevControlType: 0
+  snappedMarker: 0
+  attachExit: 0
+  exitType: 0
+  exitGeometryType: 0
+  startExitInt: 0
+  endExitInt: 0
+  startExitOffset: 0
+  extrusionDistance: 10
+  extrusionType: 0
+  fixedDistance: 10
+  connectionAngle: 10
+  connectionRadius: 5
+  exitMaterial: {fileID: 0}
+  connectionMaterial: {fileID: 0}
+  exitRoadType: 0
+  connectionRoadType: 0
+  exitInnerVertices: []
+  customColor: {r: 0, g: 0, b: 0, a: 1}
+  roadMarkerWidth: 0
+  roadShape:
+  - {x: 1.5, y: 0}
+  - {x: -1.5, y: 0}
+  roadShapeVecsGlobal:
+  - {x: -458.5985, y: 304.5588, z: -236.56227}
+  - {x: -458.65973, y: 304.55875, z: -239.56166}
+  roadShapeDistanceMin: 0
+  roadShapeDistanceMax: 1
+  perpDir: {x: 0.020009, y: 0, z: 0.9808217}
+  perpDirRotated: {x: 0.02040599, y: 2.0344954E-05, z: 0.9997918}
+  markerStartUVY: 0.17645454
+  customPoints: []
+  handleObject: {fileID: 0}

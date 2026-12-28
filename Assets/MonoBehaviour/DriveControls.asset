@@ -1,0 +1,1414 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39fa3d8997a24136984ca6e2c99902bc, type: 3}
+  m_Name: DriveControls
+  m_EditorClassIdentifier:
+  m_ActionMaps:
+  - m_Name: Player
+    m_Id: 8c6bfadc-e414-46f8-bcee-2a486b113468
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Movement
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 7e33c484-81f7-448f-9033-f85cfdfcf583
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Pause
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 966eafbb-9149-4194-8c07-ba8fd244937d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Map
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 95256b67-98fd-4597-a59e-82edc4a4d1a6
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Reset
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: b899f939-de75-4a18-a7b0-a0ff1f067c28
+      m_Processors:
+      m_Interactions: Hold(duration=1)
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Break
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 5b8efe96-b20f-4786-a4e2-70a102658ada
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Mouse
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 73ab5819-b4f6-48b9-bfb4-74c3d3dc4e05
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Click
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 62197cb0-cfc8-4487-92fe-e8e9c5598511
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Select
+      m_Type: 0
+      m_ExpectedControlType: Dpad
+      m_Id: ab81b1a2-f7e5-47b3-8105-54f31681e5ff
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Headlights
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 86c38b79-f857-4d46-80c1-638b7ecd3b94
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Any
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: dd8ce8aa-9157-462d-9a4c-3790eba032ec
+      m_Processors:
+      m_Interactions: Hold(duration=0.5)
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: AltMovement
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: d73751d1-516c-4188-9420-1758a1f1fb9a
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Radio
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 969ae706-61ed-4508-b756-f41353d1756f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Inventory
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: b0df5c0e-3255-4753-9451-0d8906016dbc
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Camera
+      m_Type: 0
+      m_ExpectedControlType: Axis
+      m_Id: 119dd9b2-17e2-483b-a5ad-939b8a4185ea
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: ChangeCamera
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: df879227-0fe1-43b3-a202-ec24f7515e8e
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Horn
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 959f46b0-722c-4aca-92d7-650abdc12443
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: 2D Vector (WASD)
+      m_Id: 0a47ece6-3c60-4689-9ae7-4929216c89b0
+      m_Path: 2DVector(mode=1)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Movement
+      m_Flags: 4
+    - m_Name: up
+      m_Id: c479978e-3f99-490e-baef-a42c7bd2c4a4
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 8f385856-86d2-4a74-b500-f41c1c7ccd5b
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 1097602c-eaf4-49d6-b9ca-9eeaa3f99d4f
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 3f008197-05c7-4b65-8115-2afcb2fabfbd
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: Two Modifiers
+      m_Id: 20f004e1-27c5-459e-aae1-e327a0bb97eb
+      m_Path: TwoModifiers
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Movement
+      m_Flags: 4
+    - m_Name: 2D Vector
+      m_Id: 163b56bb-7c01-4265-bb28-72a3184a8ecc
+      m_Path: 2DVector(mode=2)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Movement
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 46e48da8-0235-443b-a843-583b8885d067
+      m_Path: '<Gamepad>/rightTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 540acfb5-1f6d-4a2e-ad64-51c4538bef40
+      m_Path: '<Gamepad>/leftTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: left
+      m_Id: e819a347-bb54-4bbe-8b9c-60ee80b53283
+      m_Path: '<Gamepad>/leftStick/left'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: right
+      m_Id: de730879-f80a-411f-8201-f5f6d746151a
+      m_Path: '<Gamepad>/leftStick/right'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: 2D Vector
+      m_Id: 9d6aeac4-c3c2-42d5-99ba-4ff3aee4d1e1
+      m_Path: 2DVector(mode=2)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Movement
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 0ee70610-f048-4501-9cb9-8963fae9c903
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/rz'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: sterringWheel
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 45776205-dbde-4db7-adeb-79b324694d68
+      m_Path: '<Joystick>/stick/y'
+      m_Interactions:
+      m_Processors: Clamp(min=-1)
+      m_Groups: sterringWheel
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: left
+      m_Id: a9000c66-53eb-4862-b7f2-9acd78c11f24
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/stick/x'
+      m_Interactions:
+      m_Processors: Clamp(min=-1),Invert
+      m_Groups: sterringWheel
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: right
+      m_Id: e04cb790-1abc-4a9f-9d51-208896c94bf8
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/stick/x'
+      m_Interactions:
+      m_Processors: Clamp(max=1)
+      m_Groups: sterringWheel
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name:
+      m_Id: 335dd23a-db23-4293-9065-459bbbbc95e0
+      m_Path: '<Gamepad>/start'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Pause
+      m_Flags: 0
+    - m_Name:
+      m_Id: 983d9595-9b94-4a06-89f9-24693d9756b6
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Pause
+      m_Flags: 0
+    - m_Name:
+      m_Id: f3e25632-7ca0-4db1-a0c4-b93ff85f9254
+      m_Path: '<Keyboard>/p'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Pause
+      m_Flags: 0
+    - m_Name:
+      m_Id: e1c8d96a-1510-4b92-9b29-b37cc131a281
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button12'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Pause
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3931840f-eb5e-4231-9923-e0419721b2a6
+      m_Path: '<Gamepad>/select'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Map
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5adad391-03c4-47e4-85de-1123c2f06c6f
+      m_Path: '<Keyboard>/tab'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Pause
+      m_Flags: 0
+    - m_Name:
+      m_Id: 62fc87e6-df92-40eb-acc3-7fcbd0fe0ca7
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button11'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Map
+      m_Flags: 0
+    - m_Name:
+      m_Id: 967b5e80-9543-46e3-a5d2-4e3cebc9d36f
+      m_Path: '<Gamepad>/buttonNorth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Reset
+      m_Flags: 0
+    - m_Name:
+      m_Id: 169df0a6-6c1f-455d-8e87-e444fe46497b
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Reset
+      m_Flags: 0
+    - m_Name:
+      m_Id: f5e5b57f-fa3b-4a15-9838-d30f7391e137
+      m_Path: '<Gamepad>/buttonSouth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Break
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0e6e9e3c-8da6-4fe5-9cf8-242307625c16
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Break
+      m_Flags: 0
+    - m_Name:
+      m_Id: 8b2c4f5e-ad30-4f23-aba0-bd3b35b4a9ad
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button2'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Break
+      m_Flags: 0
+    - m_Name:
+      m_Id: d294cc98-ec46-45ba-933a-d0a90b1a5ea8
+      m_Path: '<Gamepad>/leftStick'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Mouse
+      m_Flags: 0
+    - m_Name:
+      m_Id: 89928461-bca5-4a3c-a8b9-e3b74f421a82
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/hat'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Mouse
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0aac8c11-60dc-400a-a88f-bf68832cd05b
+      m_Path: '<Gamepad>/buttonEast'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7341d2b6-f2c9-4049-b862-966e7ebfe458
+      m_Path: '<Keyboard>/e'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: a6c93160-aa7e-48e9-8b4a-31c0cc9992c0
+      m_Path: '<Keyboard>/enter'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: e0dbe140-40e5-4795-8823-b8cceb59a076
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button3'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: a1c9da7b-59df-45aa-9f24-66955f6b24d8
+      m_Path: '<Mouse>/leftButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9d5d73c7-20aa-4343-847d-e5c6bce19aac
+      m_Path: '<Gamepad>/dpad'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Select
+      m_Flags: 0
+    - m_Name:
+      m_Id: ba2af5c6-00c3-409b-b65a-49b8df5286f1
+      m_Path: '<Gamepad>/buttonWest'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Headlights
+      m_Flags: 0
+    - m_Name:
+      m_Id: 249537ac-f759-4361-8bf6-bff413440494
+      m_Path: '<Keyboard>/h'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Headlights
+      m_Flags: 0
+    - m_Name:
+      m_Id: 67b1bf63-b979-4fed-9c05-58c1c4d9f8ec
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button5'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Headlights
+      m_Flags: 0
+    - m_Name:
+      m_Id: f9cb3963-762f-42ef-a201-d44dd83e837c
+      m_Path: '<Keyboard>/anyKey'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Any
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0f2b5e6c-5aac-4483-97d1-710ca91a296e
+      m_Path: '<Gamepad>/buttonEast'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Any
+      m_Flags: 0
+    - m_Name:
+      m_Id: b1f6ba2a-8719-45b2-abb5-2c37001ae34c
+      m_Path: '<Gamepad>/buttonSouth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Any
+      m_Flags: 0
+    - m_Name:
+      m_Id: e565891b-a11b-4996-ae07-c047f5efe08e
+      m_Path: '<Gamepad>/buttonNorth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Any
+      m_Flags: 0
+    - m_Name:
+      m_Id: e139b9a5-af34-43e8-aed8-93d1824e6ac2
+      m_Path: '<Gamepad>/buttonWest'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Any
+      m_Flags: 0
+    - m_Name:
+      m_Id: 6d154317-733d-4a82-a66c-ddaa8134e405
+      m_Path: '<Gamepad>/leftStick'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: AltMovement
+      m_Flags: 0
+    - m_Name: 2D Vector
+      m_Id: 20058566-f47f-4c34-b44e-71925018b505
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: AltMovement
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 0936c4ba-554b-4c08-a4cf-03f7ba1264e8
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: AltMovement
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 295215cb-4ecd-43b3-913f-ff653e2e3af6
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: AltMovement
+      m_Flags: 8
+    - m_Name: left
+      m_Id: e23d632d-ec0d-4fdf-a84a-f8cbf2c41b26
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: AltMovement
+      m_Flags: 8
+    - m_Name: right
+      m_Id: f9b45ccb-8075-47c3-be24-9519dafd3e33
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: AltMovement
+      m_Flags: 8
+    - m_Name:
+      m_Id: 9d27de20-82f8-4ad3-9bb5-ed6cb3518f72
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/hat'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: AltMovement
+      m_Flags: 0
+    - m_Name: 2D Vector
+      m_Id: d3e7bcd7-3ac0-451f-9806-7ff8112f1cdc
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Radio
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 63f18e9e-99d3-400f-9b4b-ee1899992375
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Radio
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 709f53d4-7b01-4425-b4b8-5f8730724acf
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Radio
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 91283b7f-25a7-4117-afa8-67ad00ab40cb
+      m_Path: '<Keyboard>/leftArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Radio
+      m_Flags: 8
+    - m_Name: right
+      m_Id: a1ab1a04-6217-4f8c-bc09-5cec40eaf8d2
+      m_Path: '<Keyboard>/rightArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Radio
+      m_Flags: 8
+    - m_Name:
+      m_Id: 3c5cd6b6-1b97-475f-886e-3554d12149b7
+      m_Path: '<Gamepad>/dpad'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Radio
+      m_Flags: 0
+    - m_Name:
+      m_Id: b50f64df-c709-441e-8c62-e71d0e49d36a
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/hat'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Radio
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9729224f-2848-439b-bf4c-f83abb33a1d0
+      m_Path: '<Gamepad>/leftShoulder'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Inventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: 98fdb161-bce7-40ae-9513-442e296bd107
+      m_Path: '<Keyboard>/shift'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Inventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: 62a8da90-f4f4-494f-8caf-544f86abb4d8
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button7'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Inventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: a43b4ea0-cab5-4c2f-8ba0-79105c4cf53c
+      m_Path: '<Gamepad>/rightStick/x'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Camera
+      m_Flags: 0
+    - m_Name: 1D Axis
+      m_Id: a12755c3-679f-47c8-82a0-70f5f9e1950e
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Camera
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 87c7286d-9c81-4465-872b-4859a0951db3
+      m_Path: '<Keyboard>/z'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Camera
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 86629f14-a2e8-45b3-8c55-bb9a964c3108
+      m_Path: '<Keyboard>/x'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Camera
+      m_Flags: 8
+    - m_Name:
+      m_Id: 8a8a65b1-ec4a-4112-9b75-0d9e919951e5
+      m_Path: '<Keyboard>/c'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: ChangeCamera
+      m_Flags: 0
+    - m_Name:
+      m_Id: df84422f-3f7e-46de-91f0-c861e798f2b4
+      m_Path: '<Gamepad>/leftStickPress'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: ChangeCamera
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4f77b0b4-6c84-476a-a955-fe82de983aaf
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button8'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: ChangeCamera
+      m_Flags: 0
+    - m_Name:
+      m_Id: f7fa4ba1-4a0b-4d9d-9bbd-bb13bddb5c10
+      m_Path: '<Keyboard>/q'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Horn
+      m_Flags: 0
+    - m_Name:
+      m_Id: d44b4809-e422-4714-853a-7f570cf768a1
+      m_Path: '<Gamepad>/rightShoulder'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Horn
+      m_Flags: 0
+  - m_Name: PlayerABSwap
+    m_Id: c5f51486-f6d8-4b3a-8720-cae66e37fb2e
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Movement
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 9522463a-58b7-4e62-bc84-159fea610d5d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Pause
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 4c257694-fca2-4167-91d7-6b52e0bc67a6
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Map
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 370329e8-c1da-43a8-82ac-1cc71c86a22c
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Reset
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: cb35df9e-4959-4442-a7ac-091825fba086
+      m_Processors:
+      m_Interactions: Hold(duration=1)
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Break
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 457c4a31-b7a9-4a4d-be58-845a960a1ea5
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Mouse
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 95410e61-8272-4103-8eee-b378ad4549a7
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Click
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 0c15bad1-d081-46c0-96cc-8323e72b226f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Select
+      m_Type: 0
+      m_ExpectedControlType: Dpad
+      m_Id: ffd76afa-7481-4b65-85a0-12ba348bbbfd
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Headlights
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: ec29a8cd-97ad-41d1-982c-56b70bbb828d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Any
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 97befc24-33e7-4f80-81d2-b8468522d833
+      m_Processors:
+      m_Interactions: Hold(duration=0.5)
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: AltMovement
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 79d266ef-c685-49a4-8923-7db1ecdc37ef
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Radio
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 28aab0b7-f216-43b4-951c-69f37fc624f9
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Inventory
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 60005b2e-f2e5-44e0-8474-19e7c38b0b17
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Camera
+      m_Type: 0
+      m_ExpectedControlType: Axis
+      m_Id: da025896-b1bc-4e22-8bb7-8cba30780e95
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: ChangeCamera
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: fe4bbcb7-00db-4977-8ee4-67b39e567782
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Horn
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: a85c7511-26f2-40d7-bc3b-15f81c4fb09b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: 2D Vector (WASD)
+      m_Id: 5072f3eb-80a2-44c1-8651-889cf6da2741
+      m_Path: 2DVector(mode=1)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Movement
+      m_Flags: 4
+    - m_Name: up
+      m_Id: ed86fa6c-3608-4f23-98db-6db8b8a5ae43
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: down
+      m_Id: f6d959c0-dbc0-4588-a6b6-8057193cb461
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 9a1daf45-c5bc-40ce-8b57-422d77f11e8b
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 2151e9fb-8e6f-4795-9abf-61ff7aa37577
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: Two Modifiers
+      m_Id: 5c6403e6-d5c9-4be0-9f6b-5c94c0f53ad7
+      m_Path: TwoModifiers
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Movement
+      m_Flags: 4
+    - m_Name: 2D Vector
+      m_Id: da18af25-79d7-41e3-bb1f-9053b5ae1f8a
+      m_Path: 2DVector(mode=2)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Movement
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 47d3d4cc-b480-4dca-9e65-e294b506159f
+      m_Path: '<Gamepad>/rightTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 9d75976a-0761-4ef7-ad65-a6a0c5d7237a
+      m_Path: '<Gamepad>/leftTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: left
+      m_Id: d7249d3c-1f6c-4f52-9c01-aefcc984a5f7
+      m_Path: '<Gamepad>/leftStick/left'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 1562967e-d70d-4108-ad1f-9aad3edb91aa
+      m_Path: '<Gamepad>/leftStick/right'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: 2D Vector
+      m_Id: 407a10bb-037d-4c8e-bbfa-dce95c303914
+      m_Path: 2DVector(mode=2)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Movement
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 4f364895-8277-4dd1-99eb-2c029830263f
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/rz'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: sterringWheel
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 97d6e26d-c538-4708-9878-20b6080cf357
+      m_Path: '<Joystick>/stick/y'
+      m_Interactions:
+      m_Processors: Clamp(min=-1)
+      m_Groups: sterringWheel
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 57102e60-705c-4d5b-9f81-e8d4785d102a
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/stick/x'
+      m_Interactions:
+      m_Processors: Clamp(min=-1),Invert
+      m_Groups: sterringWheel
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 83db6890-2a37-4433-819e-4c6706b29e37
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/stick/x'
+      m_Interactions:
+      m_Processors: Clamp(max=1)
+      m_Groups: sterringWheel
+      m_Action: Movement
+      m_Flags: 8
+    - m_Name:
+      m_Id: 0f8baa5b-8a52-4523-abba-261be23efe61
+      m_Path: '<Gamepad>/start'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Pause
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1a140cd6-0ab3-4440-bb92-5d9e7b0a280a
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Pause
+      m_Flags: 0
+    - m_Name:
+      m_Id: b8799c72-d687-49f7-a71e-c7e72cb82e05
+      m_Path: '<Keyboard>/p'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Pause
+      m_Flags: 0
+    - m_Name:
+      m_Id: 218be4bb-b7f5-4b44-848c-d40b2d46057b
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button12'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Pause
+      m_Flags: 0
+    - m_Name:
+      m_Id: 44dfb44c-fbb7-4d55-8fc3-174b2d00295a
+      m_Path: '<Gamepad>/select'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Map
+      m_Flags: 0
+    - m_Name:
+      m_Id: b8a313d0-cc27-471e-99b1-9600a9c1ce23
+      m_Path: '<Keyboard>/tab'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Pause
+      m_Flags: 0
+    - m_Name:
+      m_Id: b729dcc1-2274-436a-806a-e9a7dcdc3eb4
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button11'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Map
+      m_Flags: 0
+    - m_Name:
+      m_Id: 32c3309f-b5ae-409d-9c3d-5c47063c5b2d
+      m_Path: '<Gamepad>/buttonNorth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Reset
+      m_Flags: 0
+    - m_Name:
+      m_Id: 60fdbe69-0c14-431a-b968-f61967016c79
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Reset
+      m_Flags: 0
+    - m_Name:
+      m_Id: 97e6ee52-87d0-44dc-b1d2-366efc32241f
+      m_Path: '<Gamepad>/buttonEast'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Break
+      m_Flags: 0
+    - m_Name:
+      m_Id: b215b1d3-a7e6-4252-be86-f29957d701e7
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Break
+      m_Flags: 0
+    - m_Name:
+      m_Id: a124619f-3bec-45f5-9fa8-e1110a310c52
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button2'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Break
+      m_Flags: 0
+    - m_Name:
+      m_Id: cbfe966a-2967-43eb-8956-368e8267ffaf
+      m_Path: '<Gamepad>/leftStick'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Mouse
+      m_Flags: 0
+    - m_Name:
+      m_Id: 08bbe925-7f8d-4aea-bec5-0191e282fb75
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/hat'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Mouse
+      m_Flags: 0
+    - m_Name:
+      m_Id: f1e38804-13cc-43d3-8e6a-a2b0546e8599
+      m_Path: '<Gamepad>/buttonSouth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 172413a4-f1f3-48d4-a8cd-8d7f00b38080
+      m_Path: '<Keyboard>/e'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 28167100-2c52-4c04-a12c-2d3faa4bd92c
+      m_Path: '<Keyboard>/enter'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0f6b6a62-c506-4f55-a987-9984207b754e
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button3'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 37ce321e-df81-4258-8395-f978dda48064
+      m_Path: '<Gamepad>/dpad'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Select
+      m_Flags: 0
+    - m_Name:
+      m_Id: d3b2edef-8cd5-43ac-9dd3-f85d90544475
+      m_Path: '<Gamepad>/buttonWest'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Headlights
+      m_Flags: 0
+    - m_Name:
+      m_Id: a3aad7fc-13c0-42da-81c3-ff34b4e9138f
+      m_Path: '<Keyboard>/h'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Headlights
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2f4ad7e3-1983-45f9-9b1f-cedfadff1874
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button5'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Headlights
+      m_Flags: 0
+    - m_Name:
+      m_Id: 57ee66b4-17d8-4127-b9ad-5d893901ca65
+      m_Path: '<Keyboard>/anyKey'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Any
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1f75b8fb-1489-40be-9330-a2ce150b68ad
+      m_Path: '<Gamepad>/buttonEast'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Any
+      m_Flags: 0
+    - m_Name:
+      m_Id: 52e32bf8-30a1-4940-870f-1de51bff7589
+      m_Path: '<Gamepad>/buttonSouth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Any
+      m_Flags: 0
+    - m_Name:
+      m_Id: e6f0b607-3a04-4366-9248-e60ceae2e3b5
+      m_Path: '<Gamepad>/buttonNorth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Any
+      m_Flags: 0
+    - m_Name:
+      m_Id: a3a8e72b-609f-4d81-bbf3-79deeb167b8c
+      m_Path: '<Gamepad>/buttonWest'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Any
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2c77b4f8-865f-440d-b1e7-374a569e205a
+      m_Path: '<Gamepad>/leftStick'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: AltMovement
+      m_Flags: 0
+    - m_Name: 2D Vector
+      m_Id: 46d94e97-cd52-4d85-9a09-b908ecd8908c
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: AltMovement
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 7bb2442e-acf7-491a-b96f-cac72ae73f47
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: AltMovement
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 7bb6e719-489e-4e4b-a781-2d7d1bc1c49f
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: AltMovement
+      m_Flags: 8
+    - m_Name: left
+      m_Id: e056b80d-2b9e-4364-8361-ccb9b6dea811
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: AltMovement
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 229e2251-4156-4e8e-b3e8-26b45160df3e
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: AltMovement
+      m_Flags: 8
+    - m_Name:
+      m_Id: 4c1c68e2-85be-419c-96ab-8e2da1243812
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/hat'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: AltMovement
+      m_Flags: 0
+    - m_Name: 2D Vector
+      m_Id: c0b48c9c-bc93-49ca-89d2-17ad3af1fbca
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Radio
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 31f819c9-f617-4fa7-a489-5c8071f4717a
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Radio
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 15fe968c-ca20-4165-860c-28e24012a725
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Radio
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 5ca30940-8e36-46e0-a0b1-3bfb0afdf00a
+      m_Path: '<Keyboard>/leftArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Radio
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 0a58dba8-04a7-4ef5-93d6-19cc07a7ab8d
+      m_Path: '<Keyboard>/rightArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Radio
+      m_Flags: 8
+    - m_Name:
+      m_Id: b2ed327d-5028-4259-a2fe-61a1014fa642
+      m_Path: '<Gamepad>/dpad'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Radio
+      m_Flags: 0
+    - m_Name:
+      m_Id: d7a8c2d6-79fb-4721-bdb9-e05e25d4ebe5
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/hat'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Radio
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1f7be790-aa1e-46b4-aaaa-adec11e2578b
+      m_Path: '<Gamepad>/leftShoulder'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Inventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: cd869bc6-232a-47bc-ad76-93b3bdc3e60c
+      m_Path: '<Keyboard>/shift'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Inventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4e3a76f4-cb3a-4399-aaf0-888fda5efe62
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button7'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: Inventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: fb73dd4d-72e9-465d-a899-f373d6c136bb
+      m_Path: '<Gamepad>/rightStick/x'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Camera
+      m_Flags: 0
+    - m_Name: 1D Axis
+      m_Id: 2439cf1c-c4d4-4860-a939-cd21b2a594cb
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Camera
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 61ee8b39-03e6-4d6d-9cb9-891e4964196c
+      m_Path: '<Keyboard>/z'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Camera
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 032c7a31-af40-43df-887f-d9faee522589
+      m_Path: '<Keyboard>/x'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Camera
+      m_Flags: 8
+    - m_Name:
+      m_Id: 50b8411f-581d-4bcb-bb9f-451727ef27ac
+      m_Path: '<Keyboard>/c'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: ChangeCamera
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7521df2e-1e59-4508-974a-b99d2d55043b
+      m_Path: '<Gamepad>/leftStickPress'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: ChangeCamera
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5683b7fe-8f1f-41ad-9954-986f8ac16ed7
+      m_Path: '<HID::Thrustmaster FGT Rumble 3-in-1>/button8'
+      m_Interactions:
+      m_Processors:
+      m_Groups: sterringWheel
+      m_Action: ChangeCamera
+      m_Flags: 0
+    - m_Name:
+      m_Id: cc3d7a3b-74f0-4cc2-b27d-766ef9449272
+      m_Path: '<Keyboard>/q'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard
+      m_Action: Horn
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4649ca08-d18c-4b6f-accf-a72135a5ce6b
+      m_Path: '<Gamepad>/rightShoulder'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Controller
+      m_Action: Horn
+      m_Flags: 0
+  - m_Name: Menu
+    m_Id: 6b096a8e-bccf-426b-b678-570f893ad8bd
+    m_Asset: {fileID: 11400000}
+    m_Actions: []
+    m_Bindings: []
+  m_ControlSchemes:
+  - m_Name: Keyboard
+    m_BindingGroup: Keyboard
+    m_DeviceRequirements:
+    - m_ControlPath: '<Keyboard>'
+      m_Flags: 0
+  - m_Name: Controller
+    m_BindingGroup: Controller
+    m_DeviceRequirements:
+    - m_ControlPath: '<Gamepad>'
+      m_Flags: 1
+  - m_Name: sterringWheel
+    m_BindingGroup: sterringWheel
+    m_DeviceRequirements:
+    - m_ControlPath: '<Joystick>'
+      m_Flags: 0

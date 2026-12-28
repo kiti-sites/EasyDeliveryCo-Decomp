@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 840092634, guid: 6f9b641ceb68134ae1eed8ce49943141, type: 3}
+  m_Name: LimSSR
+  m_EditorClassIdentifier:
+  m_Active: 0
+  Settings:
+    tracingMode: 1
+    stepStrideLength: 1
+    maxSteps: 128
+    downSample: 0
+    minSmoothness: 0.5
+    reflectSky: 1
+    ditherType: 0
+    SSR_Instance: {fileID: 0}
+    SSRShader: {fileID: 4800000, guid: 229222944cbfbc74199190b9e3155fde, type: 3}

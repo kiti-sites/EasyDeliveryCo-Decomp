@@ -1,0 +1,636 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 21804)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 26284)
+VBCSCompiler prewarm took 40.95 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rafae" at "2026-12-27T23:15:08.3973Z"
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'pt' Physical Memory: 16088 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-27T23:15:08Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 27288, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.4.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              dc34fc5b15174f85b47c3fdb0b88cb12
+  Correlation Id:          e686f8107977a2a6007af77f9bdf7e4a
+  External correlation Id: 3985458853672332229
+  Machine Id:              KFAxBlbDnG2a4mTa2Gt9S99lEU8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rafae" (connect: 0.00s, validation: 0.00s, handshake: 0.12s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rafae-notifications" at "2026-12-27T23:15:08.519777Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token mqXd8vU_8m...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4673418544494-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.14s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.7.0f1\Editor\Unity.exe
+-projectpath
+C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-rafae
+-hubSessionId
+65adf69b-cda8-406a-8222-6511bf03fc83
+-accessToken
+(hidden)
+Successfully changed project path to: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered
+C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_Recovered
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [25028]  Target information:
+
+Player connection [25028]  * "[IP] 192.168.85.1 [Port] 55504 [Flags] 2 [Guid] 275011928 [EditorId] 275011928 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25028]  * "[IP] 192.168.133.1 [Port] 55504 [Flags] 2 [Guid] 275011928 [EditorId] 275011928 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25028]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 275011928 [EditorId] 275011928 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25028]  * "[IP] 172.21.240.1 [Port] 55504 [Flags] 2 [Guid] 275011928 [EditorId] 275011928 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25028]  * "[IP] 169.254.83.107 [Port] 55504 [Flags] 2 [Guid] 275011928 [EditorId] 275011928 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25028]  * "[IP] 192.168.1.26 [Port] 55504 [Flags] 2 [Guid] 275011928 [EditorId] 275011928 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25028] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [25028] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-6996" after 0.6 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: dab935c7faa6979685f1197c592a9747
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_RecoveredUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_Recovered/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 3050 Laptop GPU
+[D3D12 Device Filter] Driver Version: 32.0.16.2147
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 3962 MB
+[D3D12 Device Filter] Processor Count: 12
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 Laptop GPU (ID=0x25a5)
+    Vendor:          NVIDIA
+    VRAM:            3962 MB
+    App VRAM Budget: 3367 MB
+    Driver:          32.0.16.2147
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56996
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+[HubClient] Got a services token from the services gateway in 0.5 seconds, 4.6 seconds after Hub sent the access token
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006218 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-EasyDeliveryCo_Demo
+Package Manager log level set to [2]
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.859 seconds
+Domain Reload Profiling: 3449ms
+	BeginReloadAssembly (364ms)
+		CreateAndSetChildDomain (21ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (47ms)
+	initialDomainReloadingComplete (183ms)
+	LoadAllAssembliesAndSetupDomain (984ms)
+		LoadAssemblies (337ms)
+		TypeCache.Refresh (596ms)
+			TypeCache.ScanAssembly (566ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1860ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (85ms)
+			BeforeProcessingInitializeOnLoad (210ms)
+			ProcessInitializeOnLoadAttributes (149ms)
+			ProcessInitializeOnLoadMethodAttributes (774ms)
+	Serialization: 129ms
+		Read: 129ms, 3978719 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 59 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.searcher@4.9.5 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.xr)
+    com.unity.burst@2.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.inputsystem@6.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.inputsystem@c9ac0c56aede)
+    com.unity.mathematics@1.4.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.render-pipelines.universal@17.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.render-pipelines.universal@713cdbd875f7)
+    com.unity.textmeshpro@5.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.textmeshpro@5861d0377263)
+    com.unity.timeline@6.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.timeline@0466ebfe4336)
+    com.unity.ugui@2.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.ugui@3dbfbfebfadf)
+    com.unity.render-pipelines.core@17.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.render-pipelines.core@a40cd0677441)
+    com.unity.shadergraph@17.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.shadergraph@96fdeecf71e5)
+    com.unity.render-pipelines.universal-config@17.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.render-pipelines.universal-config@767fc04a69c2)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.collections@6.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.collections@6d25d07c5a2e)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.profiling.core@9f367c25a5d3)
+    com.unity.test-framework@1.9.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.test-framework@952f6b43970a)
+    com.unity.test-framework.performance@6.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.test-framework.performance@df7918ed21f5)
+    com.unity.ext.nunit@2.1.1 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Package Manager] com.unity.textmeshpro is deprecated: This package is no longer supported. TextMeshPro functionalities are now included in the com.unity.ugui package. To continue using them, consider adding it to your project dependencies.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.04 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_Recovered
+ExitCode: 0 Duration: 0s490ms
+[554/702    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.41 seconds), 1 items updated, 702 evaluated
+AssetDatabase: script compilation time: 1.294621s
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.438 seconds
+Domain Reload Profiling: 3046ms
+	BeginReloadAssembly (602ms)
+		DisableScriptedObjects (67ms)
+		CreateAndSetChildDomain (192ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (126ms)
+	LoadAllAssembliesAndSetupDomain (846ms)
+		LoadAssemblies (506ms)
+		TypeCache.Refresh (121ms)
+			TypeCache.ScanAssembly (108ms)
+		AnalyzeDomain (74ms)
+			BuildScriptInfoCaches (68ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1439ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			BeforeProcessingInitializeOnLoad (142ms)
+			ProcessInitializeOnLoadAttributes (257ms)
+			ProcessInitializeOnLoadMethodAttributes (296ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (34ms)
+	Serialization: 324ms
+		Read: 265ms, 8061503 bytes
+		Write: 59ms, 166185 bytes
+Starting new worker id: 0 with log in C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_Recovered/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=05f25d9a68731b34bbe79ecd78352e48): Total: 5.226 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2131 ms
+		Asset DB Callback time: managed=57 ms, native=41 ms
+		Scripting: domain reloads=1, domain reload time=1696 ms, compile time=1298 ms, other=0 ms
+		Serialization: total=344.362 ms / 8084.8 KB (read=267.867 ms / 7885.2 KB, write=76.495 ms / 199.7 KB)
+		Project Asset Count: scripts=968, non-scripts=3096
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 43.899ms
+	ApplyChangesToAssetFolders: 1.099ms
+	Scan: 163.610ms
+	Collect global state as custom dependencies: 26.717ms
+	CategorizeScriptCompilationAssets: 34.358ms
+	ProcessAssetsWithTransientArtifactChanges: 79.445ms
+	CategorizeAssets: 97.469ms
+	CompileScripts: 1298.400ms
+	ImportOutOfDateAssets: 1468.307ms (1444.133ms without children)
+		ReloadNativeAssets: 0.084ms
+		UnloadImportedAssets: 1.355ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.971ms
+		ImportSchedulerStart: 21.757ms
+	PostProcessAllAssets: 57.698ms
+		MonoPostProcessAllAssets: 57.591ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 27.734ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.917ms
+			SyncVS.PostprocessSyncProject 3.530ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.717ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.845ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.688ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.616ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.559ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.390ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.332ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.309ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.289ms
+	UnloadStreamsBegin: 2.443ms
+	PersistCurrentRevisions: 0.218ms
+	GenerateScriptTypeHashes: 6.890ms
+	GenerateScriptTypeSerializationHashes: 11.688ms
+	Untracked: 1916.669ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Scanning for USB devices : 4.632ms
+Initializing Unity extensions:
+Unloading 299 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/sweatersDrive/Scenes/Menu/TitleScreen.unity'
+	Deserialize:            740.828 ms
+	Integration:            502.800 ms
+	Integration of assets:  54.256 ms
+	Thread Wait Time:       -0.034 ms
+	Total Operation Time:   1297.850 ms
+Unloading 4186 unused Assets / (8.3 MB). Loaded Objects now: 13134.
+Memory consumption went from 423.8 MB to 415.5 MB.
+Total: 17.885300 ms (FindLiveObjects: 1.874700 ms CreateObjectMapping: 0.699500 ms MarkObjects: 8.738000 ms  DeleteObjects: 6.284700 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/rafae/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
+Serialization during EditorStartup: 1387.98 ms / 97258.5 KB (read 1298.68 ms / 96704.1 KB, write 89.30 ms / 554.4 KB)
+	DomainReload: 453.86 ms / 11920.3 KB (read 394.50 ms / 11758.0 KB, write 59.36 ms / 162.3 KB)
+<RI> Initializing input.
+Using Windows.Gaming.Input
+<RI> Input initialized.
+[Project] Loading completed in 18.117 seconds
+	Project init time: 				14.200 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.555 seconds
+		Asset Database init time: 		2.922 seconds
+		Global illumination init time: 	0.013 seconds
+		Assemblies load time: 			3.687 seconds
+		Unity extensions init time: 	0.018 seconds
+		Asset Database refresh time: 	5.226 seconds
+	Scene opening time: 			3.512 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1798413326460,"processId":6996,"projectLoad":18.1171075,"projectInit":14.1998146,"templateInit":0.0,"packageManagerInit":0.5547494,"assetDatabaseInit":2.9218783,"globalIlluminationInit":0.0131539,"assembliesLoad":3.6868898,"unityExtensionsInit":0.0179063,"assetDatabaseRefresh":5.2258251,"sceneOpening":3.5124053}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1798413326460,"processId":6996,"editorVersion":"6000.7.0f1 (ea2b73bb28cf)","branch":"6000.7/respin/6000.7.0f1-b7846be941b4","buildType":"Release","platform":"Windows"}
+Created GICache directory at C:/Users/rafae/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.029s, timestamps: [20.670 - 20.699]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=06ce25f1b22f71842983322959f5be7e): Total: 0.141 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "mqXd8vU_"... (expires: 2026-12-28T00:24:02Z)
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+[Licensing::Client] Successfully resolved entitlement details
+Worker ready: AssetImportWorkerHW0 0
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=911ba8254dbbb804ebddee443e0770ad): Total: 0.125 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+TrimDiskCacheJob: Current cache size 0mb
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.146 seconds
+Domain Reload Profiling: 4797ms
+	BeginReloadAssembly (853ms)
+		DisableScriptedObjects (247ms)
+		CreateAndSetChildDomain (199ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (149ms)
+	LoadAllAssembliesAndSetupDomain (610ms)
+		LoadAssemblies (273ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (6ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (3148ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (25ms)
+			BeforeProcessingInitializeOnLoad (234ms)
+			ProcessInitializeOnLoadAttributes (345ms)
+			ProcessInitializeOnLoadMethodAttributes (150ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (1300ms)
+	Serialization: 360ms
+		Read: 294ms, 6260504 bytes
+		Write: 66ms, 6426272 bytes
+No restricted APIs configured; Validation skipped.
+Checking 9 assemblies for restricted APIs found 0 usage(s) in 6 ms
+
+Asset Pipeline Refresh (id=665a70f273ff6c345b6eae6225e30049): Total: 6.263 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3481 ms
+		Asset DB Callback time: managed=472 ms, native=394 ms
+		Scripting: domain reloads=1, domain reload time=1910 ms, compile time=3 ms, other=0 ms
+		Serialization: total=373.750 ms / 12389.9 KB (read=294.241 ms / 6113.8 KB, write=79.509 ms / 6276.2 KB)
+		Project Asset Count: scripts=968, non-scripts=3096
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 4.176ms
+	ApplyChangesToAssetFolders: 0.447ms
+	Collect global state as custom dependencies: 2.617ms
+	ProcessAssetsWithTransientArtifactChanges: 147.687ms
+	CategorizeAssets: 86.613ms
+	CompileScripts: 3.465ms
+	ImportOutOfDateAssets: 3161.994ms (3152.601ms without children)
+		CollectScriptTypesHashes: 2.775ms
+		ReloadNativeAssets: 3.420ms
+		UnloadImportedAssets: 1.689ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.872ms
+		ImportSchedulerStart: 3.345ms
+	PostProcessAllAssets: 858.201ms
+		PostProcessCallbackCreateDeferredMaterials 29.824ms
+		ShaderAssetModifiedCallback 13.166ms
+		ComputeShaderImportPostprocess 12.304ms
+		AssemblyValidation.PostprocessAllAssets 11.755ms
+		PostprocessAssetsUpdateCachedIcon 11.436ms
+		SpeedTreeImporter.PostprocessAllAssets 9.091ms
+		RaytracingShaderImportPostprocess 8.695ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 5.234ms
+		VCAutoAddAssetPostprocess 0.452ms
+		XRBuildSystem.XRAssetImported 0.394ms
+		MonoPostProcessAllAssets: 468.046ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 121.316ms
+			AssetPostprocessor.OnPostprocessAllAssets 56.552ms
+			PostProcessor.OnPostprocessAllAssets 31.549ms
+			MaterialPostprocessor.OnPostprocessAllAssets 26.454ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 23.976ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 23.810ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 21.038ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 19.241ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 18.582ms
+			AssetChangedListener.OnPostprocessAllAssets 13.267ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.188ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 5.325ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 3.747ms
+			SyncVS.PostprocessSyncProject 2.542ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.023ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 1.399ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 1.295ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.785ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.715ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.576ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.546ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.517ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.504ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.503ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.420ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.407ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.406ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.364ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.362ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.348ms
+			AssetEvents.OnPostprocessAllAssets 0.330ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.301ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.266ms
+			Postprocessor.OnPostprocessAllAssets 0.249ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.217ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.189ms
+	PostAssetChangesProfiler: 7.776ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.407ms
+	UnloadStreamsBegin: 1.410ms
+	PersistCurrentRevisions: 0.405ms
+	GenerateScriptTypeHashes: 11.014ms
+	GenerateScriptTypeSerializationHashes: 17.768ms
+	Untracked: 1965.233ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            215.639 ms
+	Integration:            758.518 ms
+	Integration of assets:  0.944 ms
+	Thread Wait Time:       -0.269 ms
+	Total Operation Time:   974.833 ms
+Serialization during EnterPlayMode: 608.87 ms / 56929.7 KB (read 474.43 ms / 45458.0 KB, write 134.44 ms / 11471.7 KB)
+	DomainReload: 360.58 ms / 12389.4 KB (read 294.24 ms / 6113.8 KB, write 66.33 ms / 6275.7 KB)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[GameViewFix] Could not set the Game view camera via reflection on this Unity version; select 'Main Camera' in the Game view dropdown (top-left).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EasyDeliveryRecovery.EditorTools.GameViewCameraFix:SelectMainCameraInGameViews () (at Assets/Editor/GameViewCameraFix.cs:62)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+(Filename: Assets/Editor/GameViewCameraFix.cs Line: 62)
+
+The referenced script (Unknown) on this Behaviour is missing!
+Unloading 543 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 26.699900 ms
+[CameraAutoSelect] editor-only: gameplay camera now renders direct in scene 'MountainTown' (HUD overlay RT: HUD, pause RT: PauseMenu_RT)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CameraAutoSelect:Apply () (at Assets/Recovery/CameraAutoSelect.cs:70)
+CameraAutoSelect:Awake () (at Assets/Recovery/CameraAutoSelect.cs:38)
+
+(Filename: Assets/Recovery/CameraAutoSelect.cs Line: 70)
+
+Loaded scene 'Assets/sweatersDrive/Scenes/MountainTown/MountainTown.unity'
+	Deserialize:            582.083 ms
+	Integration:            520.907 ms
+	Integration of assets:  6.632 ms
+	Thread Wait Time:       2441.147 ms
+	Total Operation Time:   3550.768 ms
+Unloading 3873 unused Assets / (31.4 MB). Loaded Objects now: 24598.
+Memory consumption went from 0.76 GB to 0.73 GB.
+Total: 34.228400 ms (FindLiveObjects: 3.420700 ms CreateObjectMapping: 0.532200 ms MarkObjects: 16.128300 ms  DeleteObjects: 13.571800 ms)
+
+MonoPathRemapper: Attempts to remap: 40414; Successful remaps: 24328
+Serialized file version minimum: 0, current 26
+[LAYOUT] About to save layout C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/rafae/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Importing 'GUID: 40cfd4af5a187034680789eaf41e060c - Path: Assets/CustomRenderTexture/ScreenWithFrost.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 40cfd4af5a187034680789eaf41e060c' -> (Import Result ID: '76b29f2c45f74c0c6753154c4d317252') in 0.014 seconds [static dependencies only]. Details - ImportResultOutputID=d3b0dc31a701740a8752b01c8232107a DependenciesID=6d33c478dbb7a8668ec3a8724311963a StaticDependenciesID=f4233049b35f98243d878d9646a3058f 
+Importing 'GUID: 34c364a361ead76419e410b19795545b - Path: Assets/RenderTexture/RearView.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 34c364a361ead76419e410b19795545b' -> (Import Result ID: 'f01b9b0792d2f6bfcc2a98bc3a1b82ca') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=18bfbe82e9f391648d90d340d4e8cb69 DependenciesID=8cd2845b53825ffebb2dcb0bf216b589 StaticDependenciesID=e7259289a159c979e24b885b48659848 
+Importing 'GUID: 37d66fc811d1f7044959850636c863cc - Path: Assets/RenderTexture/SnowTracks.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 37d66fc811d1f7044959850636c863cc' -> (Import Result ID: 'd4453796096cda153bb156221e786452') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=cd297b7f6ae111ba3869bc9ddf3942d2 DependenciesID=030fa5e19ade873ae6fd957b51bea862 StaticDependenciesID=025478eecde8655f94dfb7e2c7b6d204 
+Importing 'GUID: 9a8d1af2ebfb74141932962e2a551dd3 - Path: Assets/RenderTexture/HUD.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 9a8d1af2ebfb74141932962e2a551dd3' -> (Import Result ID: 'c52a1c0c672103ef15b7da5ffb514ca7') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=4c3af537dccc375bf294956a536f7634 DependenciesID=c76f7a71f48d4f64bb01b06dac3d39f8 StaticDependenciesID=786311e1729c44e128e1a8f13bb6e786 
+Importing 'GUID: ca79f81d0df241446a587f8bb0a03725 - Path: Assets/RenderTexture/PauseMenu_RT.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: ca79f81d0df241446a587f8bb0a03725' -> (Import Result ID: 'a88ccab71f05203fc499950bf7258da8') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=a90853e4c07109bb455ea619cc6cdc28 DependenciesID=7356f0ef4503c6c02b84357c71a22ef5 StaticDependenciesID=6815addfad5ae343a591895402e11cd7 
+Importing 'GUID: 3ca53458ee1ce1f46afc8fc34a33a5bb - Path: Assets/RenderTexture/Screen.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 3ca53458ee1ce1f46afc8fc34a33a5bb' -> (Import Result ID: '666054e1083093516d84628712c58945') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=ee28ccece090c986c8d61d3bf080c499 DependenciesID=dd870cecab4e25c518d49323043511b9 StaticDependenciesID=65284c26200d636fb52b091ab0ffea31 
+Importing 'GUID: 7d18c267d7befd2458950785e4a30052 - Path: Assets/Material/FrostRT.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7d18c267d7befd2458950785e4a30052' -> (Import Result ID: '65f542de3770635da4e1c6a3ea562554') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=8901b661f68a230562e9857074f73ae5 DependenciesID=4083bf525f6f8f4e561b676528a92d96 StaticDependenciesID=f28f714d59ef55d0f671e924691c00b8 
+Importing 'GUID: debf289c0a80d3544a7de786972d6cd6 - Path: Assets/Material/SnowTracksVisual.mat' with importer (NativeFormatImporter)
+Imported 'GUID: debf289c0a80d3544a7de786972d6cd6' -> (Import Result ID: '18bf13f1039e13e154ff72c13ca7df8a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=105a4894ba429bc88e86c4370ec64f7f DependenciesID=78dec5ad434baebb30f60e20acfe5547 StaticDependenciesID=4f1d86da1c1577aa9399eedd93d36812 
+Asset Pipeline Refresh (id=4f4af80bbb5d25a4fb869dc9b94fc813): Total: 0.138 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-rafae-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-rafae channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000007D34, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002A88, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000007D34, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002A88, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 5012
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1798413434320,"processId":6996,"allocatedMemory":18475623,"memoryLabels":[{"Default":255649},{"Permanent":15524},{"NewDelete":71081},{"Thread":4209736},{"Manager":820706},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":111279},{"Material":132},{"GfxDevice":65632},{"GfxThread":12288},{"Animation":38184},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":813387},{"Input":49504},{"JobScheduler":264},{"TextLib":21910},{"Mono":48},{"MonoCode":192},{"ScriptingNativeRuntime":1179396},{"BaseObject":190960},{"Resource":1444},{"Renderer":2552},{"Transform":4781},{"File":19625},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":334309},{"StaticString":3808},{"Utility":2674522},{"Curl":48},{"PoolAlloc":2392},{"AI":80},{"TypeTree":506450},{"ScriptManager":18576},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"CloudService":7872},{"WebRequest":8728},{"VR":53746},{"SceneManager":640},{"Video":208},{"LazyScriptCache":32},{"Tilemap":16},{"NativeArray":1080},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":72},{"CoreStats":15784},{"Identifiers":7776},{"EntityIdStore":33088},{"Gui":806367},{"EditorUtility":215175},{"VersionControl":8},{"Undo":939},{"AssetDatabase":5738820},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":39461},{"Upm":1988},{"UpmDiagnostics":8},{"AssetPackage":120},{"AssetCompliance":160},{"DrivenProperties":72},{"HubClient":1632},{"LocalIPC":348},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3473},{"Windowing":456},{"Licensing":12949},{"AssetReference":32},{"IPCStream":16312}]}

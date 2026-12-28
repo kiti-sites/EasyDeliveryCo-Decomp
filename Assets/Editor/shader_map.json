@@ -1,0 +1,17 @@
+{
+ "Hidden/Universal Render Pipeline/Blit": "Packages/com.unity.render-pipelines.universal/Shaders/Utils/Blit.shader",
+ "Hidden/Universal Render Pipeline/BokehDepthOfField": "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/BokehDepthOfField.shader",
+ "Hidden/Universal Render Pipeline/CameraMotionVectors": "Packages/com.unity.render-pipelines.universal/Shaders/CameraMotionVectors.shader",
+ "Hidden/Universal Render Pipeline/CopyDepth": "Packages/com.unity.render-pipelines.universal/Shaders/Utils/CopyDepth.shader",
+ "Hidden/Universal Render Pipeline/DBufferClear": "Packages/com.unity.render-pipelines.universal/Runtime/Decal/DBuffer/DBufferClear.shader",
+ "Hidden/Universal Render Pipeline/FallbackLoading": "Packages/com.unity.render-pipelines.universal/Shaders/Utils/FallbackLoading.shader",
+ "Hidden/Universal Render Pipeline/LensFlareDataDriven": "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/LensFlareDataDriven.shader",
+ "Hidden/Universal Render Pipeline/PaniniProjection": "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/PaniniProjection.shader",
+ "Hidden/Universal Render Pipeline/Sampling": "Packages/com.unity.render-pipelines.universal/Shaders/Utils/Sampling.shader",
+ "Hidden/Universal Render Pipeline/Terrain/Lit (Basemap Gen)": "Packages/com.unity.render-pipelines.universal/Shaders/Terrain/TerrainLitBasemapGen.shader",
+ "Hidden/Universal Render Pipeline/XR/XROcclusionMesh": "Packages/com.unity.render-pipelines.universal/Shaders/XR/XROcclusionMesh.shader",
+ "Hidden/Universal/CoreBlit": "Packages/com.unity.render-pipelines.core/Documentation~/Examples/Blit.shader",
+ "Hidden/Universal/CoreBlitColorAndDepth": "Packages/com.unity.render-pipelines.core/Documentation~/Examples/BlitColorAndDepth.shader",
+ "Hidden/Universal/HDRDebugView": "Packages/com.unity.render-pipelines.universal/Shaders/Debug/HDRDebugView.shader",
+ "Universal Render Pipeline/Simple Lit": "Packages/com.unity.render-pipelines.universal/Shaders/SimpleLit.shader"
+}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 213187a9ec58a057ba414fa3fdc24ba0, type: 3}
+  m_Name: 99.9Lofi
+  m_EditorClassIdentifier:
+  frequency: 99.9
+  signal: 1
+  tracks:
+  - {fileID: 8300000, guid: 8f4392f870c33964db1025cffc57d7c8, type: 3}
+  - {fileID: 8300000, guid: 55d0af0c690da9d44860a321176d1a5d, type: 3}
+  - {fileID: 8300000, guid: 1a48c7d4fddbd3c4680293689d3f8276, type: 3}
+  - {fileID: 8300000, guid: f7858a8fc56d7ef4e8ef0e5a8da28789, type: 3}
+  - {fileID: 8300000, guid: 2ed1fc55947f6f34b9b5b8a1a5d98dec, type: 3}
+  - {fileID: 8300000, guid: 1ab020746a0beaa4297da4912bae1cda, type: 3}
+  queue:
+  - {fileID: 8300000, guid: 55d0af0c690da9d44860a321176d1a5d, type: 3}
+  - {fileID: 8300000, guid: 1ab020746a0beaa4297da4912bae1cda, type: 3}
+  - {fileID: 8300000, guid: 2ed1fc55947f6f34b9b5b8a1a5d98dec, type: 3}
+  - {fileID: 8300000, guid: f7858a8fc56d7ef4e8ef0e5a8da28789, type: 3}
+  - {fileID: 8300000, guid: 1a48c7d4fddbd3c4680293689d3f8276, type: 3}
+  - {fileID: 8300000, guid: 8f4392f870c33964db1025cffc57d7c8, type: 3}

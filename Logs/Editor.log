@@ -1,0 +1,1538 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 4976)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 19248)
+VBCSCompiler prewarm took 82.54 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rafae" at "2026-12-28T14:29:36.4290822Z"
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'pt' Physical Memory: 16088 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-28T14:29:36Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 17692, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.4.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              adfb98a5a22a4f0296f85192fd6404b5
+  Correlation Id:          5ea3d6198f3e5bb5f473b7a9520f5b57
+  External correlation Id: 3118996084232687750
+  Machine Id:              KFAxBlbDnG2a4mTa2Gt9S99lEU8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rafae" (connect: 0.00s, validation: 0.00s, handshake: 0.19s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rafae-notifications" at "2026-12-28T14:29:36.621177Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token wluYOYjISQ...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-MSJW-HXGJ-Y2FZ-ZHA6-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 4673418544494-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-MSJW-HXGJ-Y2FZ-ZHA6-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 4673418544494-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.21s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.7.0f1\Editor\Unity.exe
+-projectpath
+C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-rafae
+-hubSessionId
+7a1c0d12-d4c7-4701-92f4-c6ff15c606fc
+-accessToken
+(hidden)
+Successfully changed project path to: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered
+C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_Recovered
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [20448]  Target information:
+
+Player connection [20448]  * "[IP] 192.168.85.1 [Port] 55504 [Flags] 2 [Guid] 281878494 [EditorId] 281878494 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20448]  * "[IP] 192.168.133.1 [Port] 55504 [Flags] 2 [Guid] 281878494 [EditorId] 281878494 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20448]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 281878494 [EditorId] 281878494 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20448]  * "[IP] 169.254.83.107 [Port] 55504 [Flags] 2 [Guid] 281878494 [EditorId] 281878494 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20448]  * "[IP] 192.168.1.26 [Port] 55504 [Flags] 2 [Guid] 281878494 [EditorId] 281878494 [Version] 1048832 [Id] WindowsEditor(7,rfonte_pc) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20448] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [20448] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-16400" after 0.0 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-MSJW-HXGJ-Y2FZ-ZHA6-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 4673418544494-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: dab935c7faa6979685f1197c592a9747
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_RecoveredUnity Data Store running and initialised
+Refreshing native plugins compatible for Editor in 2.51 ms, found 0 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_Recovered/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 3050 Laptop GPU
+[D3D12 Device Filter] Driver Version: 32.0.16.2147
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 3962 MB
+[D3D12 Device Filter] Processor Count: 12
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 Laptop GPU (ID=0x25a5)
+    Vendor:          NVIDIA
+    VRAM:            3962 MB
+    App VRAM Budget: 3367 MB
+    Driver:          32.0.16.2147
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56400
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+[HubClient] Got a services token from the services gateway in 0.6 seconds, 3.6 seconds after Hub sent the access token
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.245566 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-EasyDeliveryCo_Demo
+Package Manager log level set to [2]
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.186 seconds
+Domain Reload Profiling: 6222ms
+	BeginReloadAssembly (538ms)
+		CreateAndSetChildDomain (50ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (203ms)
+	initialDomainReloadingComplete (506ms)
+	LoadAllAssembliesAndSetupDomain (1768ms)
+		LoadAssemblies (476ms)
+		TypeCache.Refresh (1474ms)
+			TypeCache.ScanAssembly (1236ms)
+		AnalyzeDomain (4ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (3187ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (123ms)
+			BeforeProcessingInitializeOnLoad (186ms)
+			ProcessInitializeOnLoadAttributes (131ms)
+			ProcessInitializeOnLoadMethodAttributes (1551ms)
+	Serialization: 124ms
+		Read: 124ms, 3978719 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-MSJW-HXGJ-Y2FZ-ZHA6-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 4673418544494-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 59 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.searcher@4.9.5 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.xr)
+    com.unity.burst@2.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.inputsystem@6.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.inputsystem@c9ac0c56aede)
+    com.unity.mathematics@1.4.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.render-pipelines.universal@17.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.render-pipelines.universal@713cdbd875f7)
+    com.unity.textmeshpro@5.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.textmeshpro@5861d0377263)
+    com.unity.timeline@6.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.timeline@0466ebfe4336)
+    com.unity.ugui@2.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.ugui@3dbfbfebfadf)
+    com.unity.render-pipelines.core@17.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.render-pipelines.core@a40cd0677441)
+    com.unity.shadergraph@17.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.shadergraph@96fdeecf71e5)
+    com.unity.render-pipelines.universal-config@17.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.render-pipelines.universal-config@767fc04a69c2)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.collections@6.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.collections@6d25d07c5a2e)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.profiling.core@9f367c25a5d3)
+    com.unity.test-framework@1.9.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.test-framework@952f6b43970a)
+    com.unity.test-framework.performance@6.7.0 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.test-framework.performance@df7918ed21f5)
+    com.unity.ext.nunit@2.1.1 (location: C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Package Manager] com.unity.textmeshpro is deprecated: This package is no longer supported. TextMeshPro functionalities are now included in the com.unity.ugui package. To continue using them, consider adding it to your project dependencies.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.03 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_Recovered
+ExitCode: 0 Duration: 0s936ms
+[554/702    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.83 seconds), 1 items updated, 702 evaluated
+AssetDatabase: script compilation time: 2.192988s
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 5.81 ms, found 0 plugins.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.605 seconds
+Domain Reload Profiling: 3582ms
+	BeginReloadAssembly (459ms)
+		DisableScriptedObjects (67ms)
+		CreateAndSetChildDomain (171ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (83ms)
+	LoadAllAssembliesAndSetupDomain (1411ms)
+		LoadAssemblies (1117ms)
+		TypeCache.Refresh (100ms)
+			TypeCache.ScanAssembly (90ms)
+		AnalyzeDomain (54ms)
+			BuildScriptInfoCaches (50ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1606ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			BeforeProcessingInitializeOnLoad (137ms)
+			ProcessInitializeOnLoadAttributes (297ms)
+			ProcessInitializeOnLoadMethodAttributes (380ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
+	Serialization: 534ms
+		Read: 480ms, 8061503 bytes
+		Write: 54ms, 166185 bytes
+Starting new worker id: 0 with log in C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_Recovered/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=a9b0514fbc06e604ab776a49b6073710): Total: 12.643 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=8280 ms
+		Asset DB Callback time: managed=75 ms, native=52 ms
+		Scripting: domain reloads=1, domain reload time=2039 ms, compile time=2196 ms, other=0 ms
+		Serialization: total=553.272 ms / 8084.1 KB (read=486.463 ms / 7885.2 KB, write=66.810 ms / 198.9 KB)
+		Project Asset Count: scripts=968, non-scripts=3096
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 53.795ms
+	ApplyChangesToAssetFolders: 0.611ms
+	Scan: 268.779ms
+	Collect global state as custom dependencies: 26.461ms
+	CategorizeScriptCompilationAssets: 1008.391ms
+	ProcessAssetsWithTransientArtifactChanges: 53.315ms
+	CategorizeAssets: 54.354ms
+	CompileScripts: 2195.585ms
+	ImportOutOfDateAssets: 1631.288ms (1617.533ms without children)
+		ReloadNativeAssets: 0.051ms
+		UnloadImportedAssets: 0.667ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.635ms
+		ImportSchedulerStart: 12.397ms
+	PostProcessAllAssets: 75.351ms
+		MonoPostProcessAllAssets: 75.266ms
+			SyncVS.PostprocessSyncProject 36.187ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 19.399ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.074ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.922ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.954ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.621ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.429ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.406ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.340ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.267ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.230ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.205ms
+	UnloadStreamsBegin: 1.886ms
+	PersistCurrentRevisions: 0.136ms
+	GenerateScriptTypeHashes: 3.538ms
+	GenerateScriptTypeSerializationHashes: 6.057ms
+	Untracked: 7237.373ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Scanning for USB devices : 5.187ms
+Initializing Unity extensions:
+Unloading 299 Unused Serialized files (Serialized files now loaded: 0)
+Worker ready: AssetImportWorkerHW0 0
+Loaded scene 'Assets/sweatersDrive/Scenes/Menu/TitleScreen.unity'
+	Deserialize:            1613.074 ms
+	Integration:            1570.266 ms
+	Integration of assets:  79.808 ms
+	Thread Wait Time:       -0.357 ms
+	Total Operation Time:   3262.791 ms
+Unloading 4186 unused Assets / (9.4 MB). Loaded Objects now: 13134.
+Memory consumption went from 421.5 MB to 412.1 MB.
+Total: 14.443100 ms (FindLiveObjects: 1.055700 ms CreateObjectMapping: 0.356700 ms MarkObjects: 7.899300 ms  DeleteObjects: 4.744800 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/rafae/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
+Serialization during EditorStartup: 2467.42 ms / 96898.4 KB (read 2393.54 ms / 96345.8 KB, write 73.89 ms / 552.6 KB)
+	DomainReload: 659.10 ms / 11920.3 KB (read 604.69 ms / 11758.0 KB, write 54.41 ms / 162.3 KB)
+<RI> Initializing input.
+Using Windows.Gaming.Input
+<RI> Input initialized.
+[Project] Loading completed in 36.740 seconds
+	Project init time: 				31.537 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.016 seconds
+		Asset Database init time: 		1.324 seconds
+		Global illumination init time: 	0.030 seconds
+		Assemblies load time: 			12.441 seconds
+		Unity extensions init time: 	0.013 seconds
+		Asset Database refresh time: 	12.644 seconds
+	Scene opening time: 			4.847 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1798468213064,"processId":16400,"projectLoad":36.7397094,"projectInit":31.5367089,"templateInit":0.0,"packageManagerInit":0.0155018,"assetDatabaseInit":1.3238324,"globalIlluminationInit":0.0301104,"assembliesLoad":12.4414589,"unityExtensionsInit":0.0134674,"assetDatabaseRefresh":12.6443586,"sceneOpening":4.8468587}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1798468213065,"processId":16400,"editorVersion":"6000.7.0f1 (ea2b73bb28cf)","branch":"6000.7/respin/6000.7.0f1-b7846be941b4","buildType":"Release","platform":"Windows"}
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Created GICache directory at C:/Users/rafae/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.023s, timestamps: [38.219 - 38.242]
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "wluYOYjI"... (expires: 2026-12-28T16:28:54Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+TrimDiskCacheJob: Current cache size 0mb
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Starting new worker id: 1 with log in C:/Users/rafae/Downloads/EasyDeliveryRecovery/EasyDeliveryCo_Recovered/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 0ed7feb6d114438ca2dc6da4a4f2441a - Path: Assets/sweatersDrive/Scenes/MountainTown/MountainTown.unity - Importer: PreviewImporter -> (Import Result ID: '8ff201903f8ad6abb9baccae2be5ed58') in 0.0323994 seconds
+Opening scene 'Assets/sweatersDrive/Scenes/MountainTown/MountainTown.unity'
+Unloading 352 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/sweatersDrive/Scenes/MountainTown/MountainTown.unity'
+	Deserialize:            427.698 ms
+	Integration:            974.990 ms
+	Integration of assets:  153.487 ms
+	Thread Wait Time:       0.040 ms
+	Total Operation Time:   1556.215 ms
+Unloading 250 unused Assets / (17.2 MB). Loaded Objects now: 21511.
+Memory consumption went from 0.61 GB to 0.59 GB.
+Total: 19.980500 ms (FindLiveObjects: 2.581300 ms CreateObjectMapping: 0.471200 ms MarkObjects: 13.424200 ms  DeleteObjects: 3.248700 ms)
+
+Worker ready: AssetImportWorkerHW1 1
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-MSJW-HXGJ-Y2FZ-ZHA6-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 4673418544494-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.642 seconds
+Domain Reload Profiling: 2552ms
+	BeginReloadAssembly (508ms)
+		DisableScriptedObjects (121ms)
+		CreateAndSetChildDomain (140ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (73ms)
+	LoadAllAssembliesAndSetupDomain (304ms)
+		LoadAssemblies (127ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (4ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1644ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (109ms)
+			ProcessInitializeOnLoadAttributes (205ms)
+			ProcessInitializeOnLoadMethodAttributes (106ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (650ms)
+	Serialization: 156ms
+		Read: 110ms, 2265256 bytes
+		Write: 46ms, 2421917 bytes
+No restricted APIs configured; Validation skipped.
+Checking 9 assemblies for restricted APIs found 0 usage(s) in 4 ms
+
+Asset Pipeline Refresh (id=c5e491ac279018a49a9f28dfe5ec1f27): Total: 3.413 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1876 ms
+		Asset DB Callback time: managed=386 ms, native=183 ms
+		Scripting: domain reloads=1, domain reload time=964 ms, compile time=2 ms, other=0 ms
+		Serialization: total=167.441 ms / 4577.8 KB (read=110.004 ms / 2212.2 KB, write=57.437 ms / 2365.7 KB)
+		Project Asset Count: scripts=968, non-scripts=3096
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.070ms
+	ApplyChangesToAssetFolders: 0.252ms
+	Collect global state as custom dependencies: 2.788ms
+	ProcessAssetsWithTransientArtifactChanges: 89.373ms
+	CategorizeAssets: 58.445ms
+	CompileScripts: 2.446ms
+	ImportOutOfDateAssets: 1652.597ms (1646.177ms without children)
+		CollectScriptTypesHashes: 2.400ms
+		ReloadNativeAssets: 2.152ms
+		UnloadImportedAssets: 1.341ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.622ms
+		ImportSchedulerStart: 2.277ms
+	PostProcessAllAssets: 567.313ms
+		PostprocessAssetsUpdateCachedIcon 9.850ms
+		PostProcessCallbackCreateDeferredMaterials 9.678ms
+		AssemblyValidation.PostprocessAllAssets 8.927ms
+		ShaderAssetModifiedCallback 4.878ms
+		RaytracingShaderImportPostprocess 4.849ms
+		ComputeShaderImportPostprocess 4.249ms
+		SpeedTreeImporter.PostprocessAllAssets 3.895ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 1.766ms
+		VCAutoAddAssetPostprocess 0.510ms
+		XRBuildSystem.XRAssetImported 0.178ms
+		MonoPostProcessAllAssets: 383.410ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 116.870ms
+			AssetPostprocessor.OnPostprocessAllAssets 43.545ms
+			PostProcessor.OnPostprocessAllAssets 29.299ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 20.025ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 18.914ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 18.004ms
+			MaterialPostprocessor.OnPostprocessAllAssets 17.718ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 11.938ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 11.594ms
+			AssetChangedListener.OnPostprocessAllAssets 9.533ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.137ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.838ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 2.972ms
+			SyncVS.PostprocessSyncProject 2.184ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.609ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 1.121ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.975ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.636ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.513ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.441ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.428ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.425ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.386ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.340ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.316ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.312ms
+			AssetEvents.OnPostprocessAllAssets 0.311ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.293ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.277ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.256ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.240ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.234ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.172ms
+			Postprocessor.OnPostprocessAllAssets 0.168ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.164ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.153ms
+	PostAssetChangesProfiler: 5.802ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.204ms
+	UnloadStreamsBegin: 1.883ms
+	PersistCurrentRevisions: 0.129ms
+	GenerateScriptTypeHashes: 7.290ms
+	GenerateScriptTypeSerializationHashes: 12.099ms
+	Untracked: 996.209ms
+
+[CameraAutoSelect] editor-only: gameplay camera now renders direct in scene 'MountainTown' (HUD overlay RT: HUD, pause RT: PauseMenu_RT)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CameraAutoSelect:Apply () (at Assets/Recovery/CameraAutoSelect.cs:70)
+CameraAutoSelect:Awake () (at Assets/Recovery/CameraAutoSelect.cs:38)
+
+(Filename: Assets/Recovery/CameraAutoSelect.cs Line: 70)
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            314.831 ms
+	Integration:            893.044 ms
+	Integration of assets:  1.688 ms
+	Thread Wait Time:       -0.222 ms
+	Total Operation Time:   1209.341 ms
+Serialization during EnterPlayMode: 489.00 ms / 38267.2 KB (read 398.19 ms / 33314.8 KB, write 90.81 ms / 4952.4 KB)
+	DomainReload: 156.70 ms / 4577.3 KB (read 110.00 ms / 2212.2 KB, write 46.70 ms / 2365.2 KB)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[GameViewFix] Could not set the Game view camera via reflection on this Unity version; select 'Main Camera' in the Game view dropdown (top-left).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EasyDeliveryRecovery.EditorTools.GameViewCameraFix:SelectMainCameraInGameViews () (at Assets/Editor/GameViewCameraFix.cs:62)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+(Filename: Assets/Editor/GameViewCameraFix.cs Line: 62)
+
+
+G-greetings
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Your t-t-total is $10.98
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+L-looks like you d-don't have
+enough, s-sorry.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Th-thanks.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+G-greetings
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Y-you're not b-buying
+anyth-thing?
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+G-greetings
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Your t-t-total is $10.98
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+L-looks like you d-don't have
+enough, s-sorry.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Th-thanks.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+Picking random town :/
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+jobBoard:GenerateJob () (at Assets/Scripts/Assembly-CSharp/jobBoard.cs:1167)
+jobBoard:PickJobs () (at Assets/Scripts/Assembly-CSharp/jobBoard.cs:1119)
+jobBoard:Draw () (at Assets/Scripts/Assembly-CSharp/jobBoard.cs:348)
+ScreenSystem:FrameUpdate () (at Assets/Scripts/Assembly-CSharp/ScreenSystem.cs:175)
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Component.bindings.cs:259)
+MiniRenderer:Render () (at Assets/Scripts/Assembly-CSharp/MiniRenderer.cs:159)
+MiniRenderer:Update () (at Assets/Scripts/Assembly-CSharp/MiniRenderer.cs:149)
+
+(Filename: Assets/Scripts/Assembly-CSharp/jobBoard.cs Line: 1167)
+
+jobBoard+Job
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+jobBoard:ConfirmJob () (at Assets/Scripts/Assembly-CSharp/jobBoard.cs:909)
+
+(Filename: Assets/Scripts/Assembly-CSharp/jobBoard.cs Line: 909)
+
+
+G-greetings.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sShopNPC/<DoDialog>d__14:MoveNext () (at Assets/Scripts/Assembly-CSharp/sShopNPC.cs:89)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+N-n-n-nice to s-see you
+again.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+It's be-be-been a while since
+I've s-s-spoken to
+some-some-someone n-new.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+G- g-goodbye.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sShopNPC/<DoDialog>d__14:MoveNext () (at Assets/Scripts/Assembly-CSharp/sShopNPC.cs:89)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+G-greetings
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Your t-t-total is $10.98
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Th-thanks.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sTransactionNPC/<DoDialog>d__18:MoveNext () (at Assets/Scripts/Assembly-CSharp/sTransactionNPC.cs:133)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+Scanning for USB devices : 3.192ms
+
+You must be pretty tired.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+DogGuy/<DoDialog>d__39:MoveNext () (at Assets/Scripts/Assembly-CSharp/DogGuy.cs:222)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Here, a drink will help.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+This snowdrift might be a
+problem, though.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+DogGuy/<DoDialog>d__39:MoveNext () (at Assets/Scripts/Assembly-CSharp/DogGuy.cs:222)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+I trust you'll find a way to
+clear it.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Good luck
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+DogGuy/<DoDialog>d__39:MoveNext () (at Assets/Scripts/Assembly-CSharp/DogGuy.cs:222)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+I recommend trying the flower
+shop.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+DogGuy/<DoDialog>d__39:MoveNext () (at Assets/Scripts/Assembly-CSharp/DogGuy.cs:222)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Open your inventory by
+holding shift or left bumper.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+You cleared it!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+DogGuy/<DoDialog>d__39:MoveNext () (at Assets/Scripts/Assembly-CSharp/DogGuy.cs:222)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Good job!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+Toggle Save Toggled!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sToggleSave:DoToggle () (at Assets/Scripts/Assembly-CSharp/sToggleSave.cs:90)
+sToggleSave:OnTriggerExit (UnityEngine.Collider) (at Assets/Scripts/Assembly-CSharp/sToggleSave.cs:115)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sToggleSave.cs Line: 90)
+
+Material 'CarDamage (Instance)' with Shader 'Universal Render Pipeline/Lit' doesn't have a float or range property '_NoiseSeed'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.Material:GetFloatImpl (int)
+UnityEngine.Material:GetFloat (string) (at C:/build/output/unity/unity/Runtime/Export/Shaders/Material.cs:162)
+CarDamage:OnCollisionEnter (UnityEngine.Collision) (at Assets/Scripts/Assembly-CSharp/CarDamage.cs:119)
+UnityEngine.Physics:SendOnCollisionEnter (UnityEngine.Component,UnityEngine.Collision)
+UnityEngine.Physics:ReportContacts (Unity.Collections.NativeArray`1/ReadOnly<UnityEngine.ContactPairHeader>)
+UnityEngine.Physics:OnSceneContact (UnityEngine.PhysicsScene,intptr,int)
+
+[C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs line 23]
+
+Attempting to set `time` on an audio source that has a resource assigned that is not a clip is ignored!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.AudioSource:set_time (single)
+sRadioSystem:ChangeChannel (int,bool,bool) (at Assets/Scripts/Assembly-CSharp/sRadioSystem.cs:305)
+sRadioSystem:FixedUpdate () (at Assets/Scripts/Assembly-CSharp/sRadioSystem.cs:227)
+
+[Assets/Scripts/Assembly-CSharp/sRadioSystem.cs line 305]
+
+
+This view used to be so
+beautiful.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+DogGuy/<DoDialog>d__39:MoveNext () (at Assets/Scripts/Assembly-CSharp/DogGuy.cs:222)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+These old radio towers used
+to boost signals from
+far-away stations.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+easyCo seems to have turned
+them all off.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+Good luck!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+DogGuy/<DoDialog>d__39:MoveNext () (at Assets/Scripts/Assembly-CSharp/DogGuy.cs:222)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+Scanning for USB devices : 3.130ms
+Toggle Save Toggled!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sToggleSave:DoToggle () (at Assets/Scripts/Assembly-CSharp/sToggleSave.cs:90)
+UnityEngine.GameObject:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.GameObject:SendMessage (string) (at C:/build/output/unity/unity/Runtime/Export/Scripting/GameObject.bindings.cs:392)
+InteractionPoint:DoAction () (at Assets/Scripts/Assembly-CSharp/InteractionPoint.cs:22)
+sItemManager:ButtonPressed () (at Assets/Scripts/Assembly-CSharp/sItemManager.cs:497)
+sCharacterInteraction:ButtonPress () (at Assets/Scripts/Assembly-CSharp/sCharacterInteraction.cs:281)
+sCharacterInteraction:Update () (at Assets/Scripts/Assembly-CSharp/sCharacterInteraction.cs:82)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sToggleSave.cs Line: 90)
+
+Asset Pipeline Refresh (id=a6fe98158347f3641bed4764475071e3): Total: 0.012 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+
+this is just the demo silly
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sInfoDialog/<DoDialog>d__7:MoveNext () (at Assets/Scripts/Assembly-CSharp/sInfoDialog.cs:38)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+this is just the demo silly
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sInfoDialog/<DoDialog>d__7:MoveNext () (at Assets/Scripts/Assembly-CSharp/sInfoDialog.cs:38)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+
+this is just the demo silly
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+sDialog/<DoDialog>d__16:MoveNext () (at Assets/Scripts/Assembly-CSharp/sDialog.cs:117)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator) (at C:/build/output/unity/unity/Runtime/Export/Scripting/MonoBehaviour.bindings.cs:115)
+sDialog:DoDialog (string,UnityEngine.AudioClip) (at Assets/Scripts/Assembly-CSharp/sDialog.cs:106)
+sInfoDialog/<DoDialog>d__7:MoveNext () (at Assets/Scripts/Assembly-CSharp/sInfoDialog.cs:38)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Assembly-CSharp/sDialog.cs Line: 117)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            53.627 ms
+	Integration:            33.072 ms
+	Integration of assets:  0.038 ms
+	Thread Wait Time:       0.009 ms
+	Total Operation Time:   86.746 ms
+Unloading 3601 unused Assets / (2.0 MB). Loaded Objects now: 21812.
+Memory consumption went from 0.78 GB to 0.78 GB.
+Total: 21.147800 ms (FindLiveObjects: 3.183900 ms CreateObjectMapping: 0.529800 ms MarkObjects: 12.851300 ms  DeleteObjects: 4.250100 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-MSJW-HXGJ-Y2FZ-ZHA6-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 4673418544494-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Serialization during ExitPlayMode: 35.39 ms / 3747.5 KB (read 35.08 ms / 3747.5 KB, write 0.32 ms / 0.0 KB)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.814 seconds
+Domain Reload Profiling: 2744ms
+	BeginReloadAssembly (469ms)
+		DisableScriptedObjects (81ms)
+		CreateAndSetChildDomain (139ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (360ms)
+		LoadAssemblies (156ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (4ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1815ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			BeforeProcessingInitializeOnLoad (107ms)
+			ProcessInitializeOnLoadAttributes (229ms)
+			ProcessInitializeOnLoadMethodAttributes (113ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (712ms)
+	Serialization: 179ms
+		Read: 137ms, 2404888 bytes
+		Write: 41ms, 2564693 bytes
+
+Asset Pipeline Refresh (id=76d024aaa15aedd4a8083b1d350a87dd): Total: 3.120 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1942 ms
+		Asset DB Callback time: managed=38 ms, native=1 ms
+		Scripting: domain reloads=1, domain reload time=1134 ms, compile time=2 ms, other=0 ms
+		Serialization: total=190.618 ms / 4853.6 KB (read=137.719 ms / 2348.5 KB, write=52.900 ms / 2505.1 KB)
+		Project Asset Count: scripts=968, non-scripts=3096
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.578ms
+	ApplyChangesToAssetFolders: 0.269ms
+	Collect global state as custom dependencies: 3.152ms
+	ProcessAssetsWithTransientArtifactChanges: 0.157ms
+	CategorizeAssets: 57.567ms
+	CompileScripts: 2.484ms
+	ImportOutOfDateAssets: 1823.400ms (1818.409ms without children)
+		CollectScriptTypesHashes: 1.157ms
+		ReloadNativeAssets: 2.259ms
+		UnloadImportedAssets: 0.237ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.539ms
+		ImportSchedulerStart: 1.927ms
+	PostProcessAllAssets: 38.353ms
+		MonoPostProcessAllAssets: 38.348ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 116.870ms
+			AssetPostprocessor.OnPostprocessAllAssets 43.545ms
+			PostProcessor.OnPostprocessAllAssets 29.299ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 20.850ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 18.914ms
+			MaterialPostprocessor.OnPostprocessAllAssets 17.718ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 11.938ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 11.594ms
+			AssetChangedListener.OnPostprocessAllAssets 9.533ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.137ms
+			SyncVS.PostprocessSyncProject 2.246ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.225ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.609ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 1.121ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.975ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.710ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.593ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.441ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.428ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.425ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.386ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.369ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.340ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.331ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.313ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.312ms
+			AssetEvents.OnPostprocessAllAssets 0.311ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.308ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.277ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.271ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.240ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.231ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.186ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.172ms
+			Postprocessor.OnPostprocessAllAssets 0.168ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.153ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.211ms
+	UnloadStreamsBegin: 1.256ms
+	PersistCurrentRevisions: 0.139ms
+	GenerateScriptTypeHashes: 5.713ms
+	GenerateScriptTypeSerializationHashes: 9.614ms
+	Untracked: 1170.397ms
+
+[CameraAutoSelect] editor-only: gameplay camera now renders direct in scene 'MountainTown' (HUD overlay RT: HUD, pause RT: PauseMenu_RT)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CameraAutoSelect:Apply () (at Assets/Recovery/CameraAutoSelect.cs:70)
+CameraAutoSelect:Awake () (at Assets/Recovery/CameraAutoSelect.cs:38)
+
+(Filename: Assets/Recovery/CameraAutoSelect.cs Line: 70)
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            65.479 ms
+	Integration:            917.471 ms
+	Integration of assets:  0.063 ms
+	Thread Wait Time:       -0.045 ms
+	Total Operation Time:   982.969 ms
+Serialization during EnterPlayMode: 259.61 ms / 9658.6 KB (read 176.91 ms / 4574.3 KB, write 82.70 ms / 5084.3 KB)
+	DomainReload: 179.01 ms / 4853.1 KB (read 137.72 ms / 2348.5 KB, write 41.29 ms / 2504.6 KB)
+[Licensing::Client] Successfully resolved entitlement details
+[GameViewFix] Could not set the Game view camera via reflection on this Unity version; select 'Main Camera' in the Game view dropdown (top-left).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EasyDeliveryRecovery.EditorTools.GameViewCameraFix:SelectMainCameraInGameViews () (at Assets/Editor/GameViewCameraFix.cs:62)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+(Filename: Assets/Editor/GameViewCameraFix.cs Line: 62)
+
+[Licensing::Client] Successfully resolved entitlement details
+Material 'CarDamage (Instance)' with Shader 'Universal Render Pipeline/Lit' doesn't have a float or range property '_NoiseSeed'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.Material:GetFloatImpl (int)
+UnityEngine.Material:GetFloat (string) (at C:/build/output/unity/unity/Runtime/Export/Shaders/Material.cs:162)
+CarDamage:OnCollisionEnter (UnityEngine.Collision) (at Assets/Scripts/Assembly-CSharp/CarDamage.cs:119)
+UnityEngine.Physics:SendOnCollisionEnter (UnityEngine.Component,UnityEngine.Collision)
+UnityEngine.Physics:ReportContacts (Unity.Collections.NativeArray`1/ReadOnly<UnityEngine.ContactPairHeader>)
+UnityEngine.Physics:OnSceneContact (UnityEngine.PhysicsScene,intptr,int)
+
+[C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs line 23]
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            48.434 ms
+	Integration:            32.087 ms
+	Integration of assets:  0.035 ms
+	Thread Wait Time:       -0.007 ms
+	Total Operation Time:   80.549 ms
+Unloading 36 unused Assets / (16.6 MB). Loaded Objects now: 21835.
+Memory consumption went from 0.77 GB to 0.75 GB.
+Total: 22.429500 ms (FindLiveObjects: 2.726500 ms CreateObjectMapping: 0.324500 ms MarkObjects: 12.092500 ms  DeleteObjects: 6.907100 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-MSJW-HXGJ-Y2FZ-ZHA6-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 4673418544494-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Serialization during ExitPlayMode: 40.01 ms / 3741.2 KB (read 32.67 ms / 3741.2 KB, write 7.34 ms / 0.0 KB)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'aa70556ca98f092fb0f72b25085a40c2') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=dc8acf91b4f064aef5255f9a71ff34fa DependenciesID=348ae19e624800cfe466c5b5f7a0ccea StaticDependenciesID=5f46e5d2fc13995f44cda4fd4276a63a 
+Importing 'GUID: 40cfd4af5a187034680789eaf41e060c - Path: Assets/CustomRenderTexture/ScreenWithFrost.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 40cfd4af5a187034680789eaf41e060c' -> (Import Result ID: '76b29f2c45f74c0c6753154c4d317252') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=d3b0dc31a701740a8752b01c8232107a DependenciesID=6d33c478dbb7a8668ec3a8724311963a StaticDependenciesID=f4233049b35f98243d878d9646a3058f 
+Importing 'GUID: 34c364a361ead76419e410b19795545b - Path: Assets/RenderTexture/RearView.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 34c364a361ead76419e410b19795545b' -> (Import Result ID: 'f01b9b0792d2f6bfcc2a98bc3a1b82ca') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=18bfbe82e9f391648d90d340d4e8cb69 DependenciesID=8cd2845b53825ffebb2dcb0bf216b589 StaticDependenciesID=e7259289a159c979e24b885b48659848 
+Importing 'GUID: 37d66fc811d1f7044959850636c863cc - Path: Assets/RenderTexture/SnowTracks.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 37d66fc811d1f7044959850636c863cc' -> (Import Result ID: 'd4453796096cda153bb156221e786452') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=cd297b7f6ae111ba3869bc9ddf3942d2 DependenciesID=030fa5e19ade873ae6fd957b51bea862 StaticDependenciesID=025478eecde8655f94dfb7e2c7b6d204 
+Importing 'GUID: 9a8d1af2ebfb74141932962e2a551dd3 - Path: Assets/RenderTexture/HUD.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 9a8d1af2ebfb74141932962e2a551dd3' -> (Import Result ID: 'c52a1c0c672103ef15b7da5ffb514ca7') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=4c3af537dccc375bf294956a536f7634 DependenciesID=c76f7a71f48d4f64bb01b06dac3d39f8 StaticDependenciesID=786311e1729c44e128e1a8f13bb6e786 
+Importing 'GUID: ca79f81d0df241446a587f8bb0a03725 - Path: Assets/RenderTexture/PauseMenu_RT.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: ca79f81d0df241446a587f8bb0a03725' -> (Import Result ID: 'a88ccab71f05203fc499950bf7258da8') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=a90853e4c07109bb455ea619cc6cdc28 DependenciesID=7356f0ef4503c6c02b84357c71a22ef5 StaticDependenciesID=6815addfad5ae343a591895402e11cd7 
+Importing 'GUID: 3ca53458ee1ce1f46afc8fc34a33a5bb - Path: Assets/RenderTexture/Screen.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 3ca53458ee1ce1f46afc8fc34a33a5bb' -> (Import Result ID: '666054e1083093516d84628712c58945') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=ee28ccece090c986c8d61d3bf080c499 DependenciesID=dd870cecab4e25c518d49323043511b9 StaticDependenciesID=65284c26200d636fb52b091ab0ffea31 
+Importing 'GUID: 7d18c267d7befd2458950785e4a30052 - Path: Assets/Material/FrostRT.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7d18c267d7befd2458950785e4a30052' -> (Import Result ID: 'b7803d53c2e5fc1a61c970035b9ec08e') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=8901b661f68a230562e9857074f73ae5 DependenciesID=8f410cf49e294cfe61a1471c7bdc1321 StaticDependenciesID=7a215afedeb801e6f0d7670efc3357ce 
+Importing 'GUID: debf289c0a80d3544a7de786972d6cd6 - Path: Assets/Material/SnowTracksVisual.mat' with importer (NativeFormatImporter)
+Imported 'GUID: debf289c0a80d3544a7de786972d6cd6' -> (Import Result ID: '69c6a8663c97414fcceaca2e0e572551') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=105a4894ba429bc88e86c4370ec64f7f DependenciesID=e54a256254cc6a763040981898f75c6d StaticDependenciesID=5639cf2f0b09b4750f8827e7ff8d96ad 
+Asset Pipeline Refresh (id=f88d1002962423e4bb317d05e5341083): Total: 0.170 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0ed7feb6d114438ca2dc6da4a4f2441a - Path: Assets/sweatersDrive/Scenes/MountainTown/MountainTown.unity' with importer (DefaultImporter)
+Imported 'GUID: 0ed7feb6d114438ca2dc6da4a4f2441a' -> (Import Result ID: 'ead45b61ffb07894690bd0ce3841b4ab') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=f61b153013bd8fb19ab6b357898300a9 DependenciesID=225d0bc373535382da36bfd2e0628e93 StaticDependenciesID=637ed2eeed05080774989169df8d8ec3 
+Asset Pipeline Refresh (id=7d12a1ea363035948bb03004db0980f4): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+MonoPathRemapper: Attempts to remap: 53106; Successful remaps: 36492
+Serialized file version minimum: 0, current 26
+[LAYOUT] About to save layout C:\Users\rafae\Downloads\EasyDeliveryRecovery\EasyDeliveryCo_Recovered\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/rafae/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Importing 'GUID: 40cfd4af5a187034680789eaf41e060c - Path: Assets/CustomRenderTexture/ScreenWithFrost.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 40cfd4af5a187034680789eaf41e060c' -> (Import Result ID: '76b29f2c45f74c0c6753154c4d317252') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=d3b0dc31a701740a8752b01c8232107a DependenciesID=6d33c478dbb7a8668ec3a8724311963a StaticDependenciesID=f4233049b35f98243d878d9646a3058f 
+Importing 'GUID: 34c364a361ead76419e410b19795545b - Path: Assets/RenderTexture/RearView.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 34c364a361ead76419e410b19795545b' -> (Import Result ID: 'f01b9b0792d2f6bfcc2a98bc3a1b82ca') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=18bfbe82e9f391648d90d340d4e8cb69 DependenciesID=8cd2845b53825ffebb2dcb0bf216b589 StaticDependenciesID=e7259289a159c979e24b885b48659848 
+Importing 'GUID: 3ca53458ee1ce1f46afc8fc34a33a5bb - Path: Assets/RenderTexture/Screen.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 3ca53458ee1ce1f46afc8fc34a33a5bb' -> (Import Result ID: '666054e1083093516d84628712c58945') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=ee28ccece090c986c8d61d3bf080c499 DependenciesID=dd870cecab4e25c518d49323043511b9 StaticDependenciesID=65284c26200d636fb52b091ab0ffea31 
+Importing 'GUID: 7d18c267d7befd2458950785e4a30052 - Path: Assets/Material/FrostRT.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7d18c267d7befd2458950785e4a30052' -> (Import Result ID: 'b7803d53c2e5fc1a61c970035b9ec08e') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=8901b661f68a230562e9857074f73ae5 DependenciesID=8f410cf49e294cfe61a1471c7bdc1321 StaticDependenciesID=7a215afedeb801e6f0d7670efc3357ce 
+Asset Pipeline Refresh (id=85e763df8b8101749b34468abfa67afb): Total: 0.061 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-rafae-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-rafae channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000004858, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002614, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000004858, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002614, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4956
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1798469175907,"processId":16400,"allocatedMemory":18781086,"memoryLabels":[{"Default":311844},{"Permanent":15524},{"NewDelete":75321},{"Thread":4212768},{"Manager":820847},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":112787},{"Material":8408},{"GfxDevice":72472},{"GfxThread":21504},{"Animation":124240},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":1266915},{"Input":49504},{"JobScheduler":264},{"TextLib":21910},{"Mono":48},{"MonoCode":192},{"ScriptingNativeRuntime":1179396},{"BaseObject":402000},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":37539},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":450643},{"StaticString":3808},{"Utility":2674522},{"Curl":48},{"PoolAlloc":2392},{"AI":80},{"TypeTree":523958},{"ScriptManager":24768},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"CloudService":8160},{"WebRequest":624},{"VR":53746},{"SceneManager":640},{"Video":208},{"LazyScriptCache":32},{"Tilemap":16},{"NativeArray":1620},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":72},{"CoreStats":15784},{"Identifiers":7776},{"EntityIdStore":33088},{"Gui":818646},{"EditorUtility":217751},{"VersionControl":8},{"Undo":939},{"AssetDatabase":5738780},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":39461},{"Upm":1988},{"UpmDiagnostics":8},{"AssetPackage":120},{"AssetCompliance":160},{"DrivenProperties":72},{"HubClient":1632},{"LocalIPC":348},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3473},{"Windowing":456},{"Licensing":12949},{"AssetReference":32},{"IPCStream":16312}]}
